@@ -38,6 +38,35 @@ its in-house visual studio.
 [Read the project guide](https://github.com/App-Artery/thrivy-technologies#readme)
 · [Open the developer guide](https://github.com/App-Artery/thrivy-technologies/blob/main/docs/DEVELOPER-GUIDE.md)
 
+### [NewsPulse](https://github.com/kelvinmwega/newspulse)
+
+A daily AI-summarised news feed. Stories from newsrooms around the world, with a
+daily AI briefing and a shareable page for every story, rebuilt every six hours
+as a fully static site.
+
+[Visit the site](https://newspulse.app-artery.com) ·
+[Read the project guide](https://github.com/kelvinmwega/newspulse#readme) ·
+[Open the developer guide](https://github.com/kelvinmwega/newspulse/blob/main/docs/DEVELOPER-GUIDE.md)
+
+### [Fleet Log](https://github.com/kelvinmwega/fleet-management)
+
+Workshop management for independent garages: the cars on the floor, what each
+one is waiting for, who has it, and what it comes to, without the price tag of a
+dealer management system.
+
+[Visit the site](https://fleet.app-artery.com) ·
+[Read the project guide](https://github.com/kelvinmwega/fleet-management#readme) ·
+[Open the developer guide](https://github.com/kelvinmwega/fleet-management/blob/main/docs/DEVELOPMENT.md)
+
+### [asset-mgt](https://github.com/kelvinmwega/asset-mgt)
+
+A small, self-hosted IT asset register. It tracks laptops, phones and other kit
+from purchase through assignment, repair and retirement, and answers one
+question: who has which laptop, and since when?
+
+[Visit the site](https://asset-mgt-ten.vercel.app) ·
+[Read the project guide](https://github.com/kelvinmwega/asset-mgt#readme)
+
 ## Getting oriented
 
 - Start with each repository's `README.md` for purpose, local commands, and
