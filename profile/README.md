@@ -54,7 +54,7 @@ Workshop management for independent garages: the cars on the floor, what each
 one is waiting for, who has it, and what it comes to, without the price tag of a
 dealer management system.
 
-[Visit the site](https://fleet.app-artery.com) ·
+[Visit the site](https://fleet-log.app-artery.com) ·
 [Read the project guide](https://github.com/kelvinmwega/fleet-management#readme) ·
 [Open the developer guide](https://github.com/kelvinmwega/fleet-management/blob/main/docs/DEVELOPMENT.md)
 
@@ -66,6 +66,16 @@ question: who has which laptop, and since when?
 
 [Visit the site](https://asset-mgt-ten.vercel.app) ·
 [Read the project guide](https://github.com/kelvinmwega/asset-mgt#readme)
+
+### Morsel
+
+A feature-complete, invite-oriented food social experiment for discovering
+dishes through personalized taste similarity. The project is not actively
+maintained; the public demo remains available as a record of the completed
+experience.
+
+[Visit the live demo](https://app.morsel.app-artery.com) ·
+**Status: feature-complete, unmaintained**
 
 ## Getting oriented
 
