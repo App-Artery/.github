@@ -54,7 +54,7 @@ Workshop management for independent garages: the cars on the floor, what each
 one is waiting for, who has it, and what it comes to, without the price tag of a
 dealer management system.
 
-[Visit the site](https://fleet.app-artery.com) ·
+[Visit the site](https://fleet-log.app-artery.com) ·
 [Read the project guide](https://github.com/kelvinmwega/fleet-management#readme) ·
 [Open the developer guide](https://github.com/kelvinmwega/fleet-management/blob/main/docs/DEVELOPMENT.md)
 
